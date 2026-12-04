@@ -475,22 +475,9 @@
       </div>
       <!-- Add more .hero-slide.hero-slide--feature blocks here for a longer
            rotation - the --feature variant is the reusable Event/News
-           two-column layout (text left, media right). -->
-      <div class="hero-slide hero-slide--feature" data-hero-slide="1">
-        <div class="hero-feature-content">
-          <p class="hero-slide-tag">Event</p>
-          <h2 class="hero-slide-headline">aiDataWorks Will Be at Dreamforce 2026</h2>
-          <p class="hero-slide-subhead">September 15&ndash;17, San Francisco, CA &mdash; let's talk data while we're there.</p>
-          <div class="hero-bottom-row">
-            <div class="hero-cta-row is-visible">
-              <a class="hero-cta-secondary" href="dreamforce-2026.html">Read More &rarr;</a>
-            </div>
-          </div>
-        </div>
-        <div class="hero-feature-media">
-          <img src="assets/events/dreamforce-2026.png" alt="Dreamforce 2026, September 15-17, San Francisco, CA">
-        </div>
-      </div>
+           two-column layout (text left, media right). The Dreamforce 2026
+           slide used it and was retired after the event (see commit
+           6442dbc for the markup). -->
     </div>
   </div>
   <div class="hero-inner">
@@ -1403,6 +1390,10 @@
     var heroDots = heroCarousel.querySelectorAll('.hero-carousel-dot');
     var heroPrevBtn = document.getElementById('heroPrevBtn');
     var heroNextBtn = document.getElementById('heroNextBtn');
+    if (heroSlides.length < 2) {
+      heroPrevBtn.style.display = 'none';
+      heroNextBtn.style.display = 'none';
+    }
     var heroCurrent = 0;
     var heroTimer = null;
     var heroPrefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
