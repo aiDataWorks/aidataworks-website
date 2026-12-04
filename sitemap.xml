@@ -6,13 +6,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.aidata.works/blog/governing-legacy-mainframe-cobol-data/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.aidata.works/blog/powercenter-to-idmc-what-breaks/</loc>
     <lastmod>2026-11-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.aidata.works/blog.html</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -139,6 +144,11 @@
     <loc>https://www.aidata.works/industry-retail-cpg.html</loc>
     <lastmod>2026-11-10</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.aidata.works/news/brandon-brake-vp-sales/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.aidata.works/news/fortra-partnership/</loc>
